@@ -1,0 +1,33 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+}
+
+.navigation-wrap {
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.top-banner {
+  padding: 100px 0;
+  text-align: center;
+  background: #f8f9fa;
+}
+
+.main-btn {
+  background: #A82C48;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+}
+
+.counter-section {
+  padding: 60px 0;
+  color: #f2f2f2;
+  background: #A82C48;
+}
+
+h1, h2 {
+  font-weight: 700;
+}
